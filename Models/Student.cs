@@ -29,7 +29,13 @@ public class Student
     [Display(Name = "Ngành học")]
     public string? Major { get; set; }
 
+<<<<<<< HEAD
     [DataType(DataType.Date)]
     [Display(Name = "Ngày sinh")]
     public DateTime? DateOfBirth { get; set; }
 }
+=======
+    [Display(Name = "Ngày sinh")]
+    public DateTime? DateOfBirth { get; set; }
+}
+>>>>>>> 08e2674 (update files)

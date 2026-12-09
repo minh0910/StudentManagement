@@ -16,4 +16,8 @@ public class ApplicationDbContext(DbContextOptions<ApplicationDbContext> options
             .HasIndex(student => student.StudentCode)
             .IsUnique();
     }
+<<<<<<< HEAD
 }
+=======
+}
+>>>>>>> 08e2674 (update files)
