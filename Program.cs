@@ -24,9 +24,11 @@ if (!app.Environment.IsDevelopment())
 {
     app.UseExceptionHandler("/Home/Error");
     app.UseHsts();
+    // Only redirect to HTTPS outside Development: the default "http" launch
+    // profile has no HTTPS port, which otherwise logs a warning on every run.
+    app.UseHttpsRedirection();
 }
 
-app.UseHttpsRedirection();
 app.UseStaticFiles();
 app.UseRouting();
 app.UseAuthorization();
