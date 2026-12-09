@@ -6,11 +6,26 @@
 ## Build outputs
 bin/
 obj/
+artifacts/
+publish/
+TestResults/
 
 ## Local database
 *.db
 *.db-shm
 *.db-wal
+
+## Logs and temporary files
+*.log
+*.cache
+.DS_Store
+Thumbs.db
+
+## Local secrets and settings
+.env
+.env.*
+!.env.example
+appsettings.Development.json
 
 ## IDE
 .idea/
